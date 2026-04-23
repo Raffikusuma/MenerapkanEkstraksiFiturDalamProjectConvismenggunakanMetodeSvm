@@ -1,0 +1,2 @@
+# MenerapkanEkstraksiFiturDalamProjectConvismenggunakanMetodeSvm
+Tugas
